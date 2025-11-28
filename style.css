@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.section-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0px 20px;
+    background: linear-gradient(135deg, #8fbc8f 0%, #556b2f 100%);
+    color: white;
+    min-height: 100vh;
+}
+
+.section-main-logo {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 30px;
+}
+
+.section-main-title {
+    font-family: 'Lora', serif;
+    font-size: 48px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.section-main-subtitle {
+    font-size: 24px;
+    margin-bottom: 40px;
+    font-weight: 300;
+    max-width: 600px;
+}
+
+.section-main-button {
+    background-color: #2f4f4f;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.section-main-button:hover {
+    background-color: #1a2f2f;
+}
+
+.second-section {
+    display: flex;
+    align-items: center;
+    padding: 100px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 60px;
+}
+
+.second-section-img {
+    width: 50%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.second-section-info {
+    width: 50%;
+}
+
+.section-subtitle {
+    font-family: 'Lora', serif;
+    font-size: 16px;
+    color: #8fbc8f;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.section-title {
+    font-family: 'Lora', serif;
+    font-size: 36px;
+    color: #2f4f4f;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.second-section-text {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.second-section-name {
+    font-size: 16px;
+    color: #666;
+}
+
+.second-section-name2 {
+    font-weight: 700;
+    color: #2f4f4f;
+}
+
+.third-section {
+    padding: 100px 20px;
+    text-align: center;
+    background-color: #f9f9f9;
+}
+
+.third-section-books {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 50px auto 0;
+}
+
+.third-section-book {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px 20px;
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.third-section-book:hover {
+    transform: translatey( -5px);
+}
+
+.book-img {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.book-title {
+    margin: 10px 0 5px 0;
+    color: #556b2f;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.book-author {
+    margin: 2px 0;
+    color: #666;
+}
+
+.book-price {
+    margin: 0;
+    color: #8fbc8f;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #2f4f4f;
+    padding: 100px 20px;
+    color: white;
+    text-align: center;
+}
+
+.footer-title {
+    color: #fff;
+}
+
+.footer-text {
+    width: 600px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #8fbc8f;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.footer-text-main {
+    color: #fff;
+}
+
+.footer-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form-title {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.form-input {
+    width: 400px;
+    height: 40px;
+    margin-bottom: 10px;
+    padding: 0 10px;
+    background-color: #2f4f4f;
+    color: #fff;
+    border: 1px solid #fff;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.form-input::placeholder {
+    color: #ccc;
+}
+
+.footer-button {
+    margin-top: 30px;
+    padding: 10px 20px;
+    background-color: #8fbc8f;
+    color: #fff;
+    font-weight: 600;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.footer-button:hover {
+    background-color: #7da87d;
+}
+
+
+@media (max-width: 768px) {
+    .second-section {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .second-section-img,
+    .second-section-info {
+        width: 100%;
+    }
+    
+    .footer-text {
+        width: 100%;
+    }
+    
+    .form-input {
+        width: 100%;
+    }
+    
+    .section-main-title {
+        font-size: 36px;
+    }
+    
+    .section-title {
+        font-size: 28px;
+    }
+}
